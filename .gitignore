@@ -6,5 +6,11 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Node (if tooling is ever added)
+# Node / Vite
 node_modules/
+dist/
+*.local
+*.log
+
+# Local archive of the previous static pages
+_old/
